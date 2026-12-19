@@ -1,0 +1,23 @@
+<launch>
+    <node pkg="exercicio_6" exec="robot_news_station" name="robot_news_station_BB_8">
+        <param name="robot_name" value="BB_8"/>
+    </node>
+
+    <node pkg="exercicio_6" exec="robot_news_station" name="robot_news_station_Giskard">
+        <param name="robot_name" value="Giskard"/>
+    </node>
+
+    <node pkg="exercicio_6" exec="robot_news_station" name="robot_news_station_C_3PO">
+        <param name="robot_name" value="C_3PO"/>
+    </node>
+
+    <node pkg="exercicio_6" exec="robot_news_station" name="robot_news_station_R2D2">
+        <param name="robot_name" value="R2D2"/>
+    </node>
+
+    <node pkg="exercicio_6" exec="robot_news_station" name="robot_news_station_Daneel">
+        <param name="robot_name" value="Daneel"/>
+    </node>
+
+    <node pkg="exercicio_6" exec="smartphone"/>
+</launch>
